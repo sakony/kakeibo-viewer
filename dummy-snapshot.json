@@ -1,0 +1,94 @@
+{
+  "current_period": {
+    "allowance": {
+      "remaining_jpy": 11550,
+      "usage_percent": 61.5
+    },
+    "categories": [
+      {
+        "amount_jpy": 46200,
+        "name": "食費",
+        "personal_jpy": 7200
+      },
+      {
+        "amount_jpy": 58000,
+        "name": "住居・固定費",
+        "personal_jpy": 0
+      },
+      {
+        "amount_jpy": 6800,
+        "name": "書籍",
+        "personal_jpy": 6800
+      },
+      {
+        "amount_jpy": 4450,
+        "name": "交際費",
+        "personal_jpy": 4450
+      },
+      {
+        "amount_jpy": 13000,
+        "name": "日用品",
+        "personal_jpy": 0
+      }
+    ],
+    "end": "2026-12-24",
+    "expense_jpy": 128450,
+    "personal_jpy": 18450,
+    "start": "2026-11-25",
+    "transactions": [
+      {
+        "amount_jpy": 550,
+        "budget_scope": "personal",
+        "category": "食費",
+        "date": "2026-12-17",
+        "items": [
+          {
+            "amount_jpy": 550,
+            "name": "弁当",
+            "quantity": 1
+          }
+        ],
+        "merchant": "サンプル商店",
+        "payment_method": "サンプルペイ"
+      },
+      {
+        "amount_jpy": 2800,
+        "budget_scope": "personal",
+        "category": "書籍",
+        "date": "2026-12-15",
+        "items": [
+          {
+            "amount_jpy": 2800,
+            "name": "技術書（架空）",
+            "quantity": 1
+          }
+        ],
+        "merchant": "架空書店",
+        "payment_method": "サンプルカード"
+      },
+      {
+        "amount_jpy": 6240,
+        "budget_scope": "household",
+        "category": "食費",
+        "date": "2026-12-10",
+        "items": [],
+        "merchant": "架空スーパー",
+        "payment_method": "サンプルペイ"
+      },
+      {
+        "amount_jpy": 5800,
+        "budget_scope": "household",
+        "category": "住居・固定費",
+        "date": "2026-12-01",
+        "items": [],
+        "merchant": "架空通信",
+        "payment_method": "口座振替（架空）"
+      }
+    ],
+    "balance_jpy": 176550
+  },
+  "generated_at": "2026-12-17T22:30:00+09:00",
+  "past_periods": [],
+  "schema_version": 1,
+  "type": "kakeibo_snapshot"
+}

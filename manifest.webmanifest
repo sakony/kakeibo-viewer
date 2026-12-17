@@ -1,0 +1,1 @@
+{"background_color":"#eef3f0","description":"Driveの単一スナップショットを読む静的PWAの検証用アプリ","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"./icon.svg","type":"image/svg+xml"}],"lang":"ja","name":"Private Kakeibo PoC","scope":"./","short_name":"家計簿PoC","start_url":"./","theme_color":"#123c33"}
